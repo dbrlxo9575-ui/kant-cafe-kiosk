@@ -59,14 +59,8 @@ if not cart:
 else:
     total = 0
     print("=== 영수증 ===")
-    for item in cart:
-        subtotal = item["price"] * item["count"]
-        total += subtotal
-        print(f"{item['name']} x {item['count']} = {subtotal}원")
-    print(f"합계: {total}원")
-
     
 
-
-# TODO 8. 합계가 10,000원 이상이면 10% 할인한 뒤 결제 금액을 출력하세요.
+    # TODO 8. 합계가 10,000원 이상이면 10% 할인한 뒤 결제 금액을 출력하세요.
+   
 
